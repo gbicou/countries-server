@@ -13,7 +13,7 @@ catalog:
   '@stylistic/eslint-plugin': 6.1.1
   '@types/node': 24.19.5
   eslint: 10.17.0
-  eslint-plugin-jsdoc: 63.3.3
+  eslint-plugin-jsdoc: 65.10.2
   eslint-plugin-unicorn: 68.0.0
   graphql: 16.15.0
   tsdown: 0.23.13
