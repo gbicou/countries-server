@@ -10,7 +10,7 @@ allowBuilds:
 
 catalog:
   '@eslint/js': 10.0.1
-  '@stylistic/eslint-plugin': 5.10.0
+  '@stylistic/eslint-plugin': 6.1.1
   '@types/node': 24.19.5
   eslint: 10.17.0
   eslint-plugin-jsdoc: 63.3.3
