@@ -1,5 +1,12 @@
 # @bicou/countries-server-schema
 
+## [1.7.3](https://github.com/gbicou/countries-server/compare/countries-server-schema-v1.7.2...countries-server-schema-v1.7.3) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency graphql to v17 ([#721](https://github.com/gbicou/countries-server/issues/721)) ([5b59188](https://github.com/gbicou/countries-server/commit/5b5918876ecd1927413d92bb5013bf186368e08f))
+
 ## [1.7.2](https://github.com/gbicou/countries-server/compare/countries-server-schema-v1.7.1...countries-server-schema-v1.7.2) (2025-11-28)
 
 

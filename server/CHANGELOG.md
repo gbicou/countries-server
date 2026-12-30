@@ -1,5 +1,36 @@
 # @bicou/countries-server
 
+## [1.6.8](https://github.com/gbicou/countries-server/compare/countries-server-v1.6.7...countries-server-v1.6.8) (2026-12-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency graphql-yoga to v5.18.1 ([#609](https://github.com/gbicou/countries-server/issues/609)) ([9e21482](https://github.com/gbicou/countries-server/commit/9e21482c0ec9ab3d745049eb69e436c507d5801a))
+* **deps:** update dependency graphql-yoga to v5.19.0 ([#643](https://github.com/gbicou/countries-server/issues/643)) ([74e8c72](https://github.com/gbicou/countries-server/commit/74e8c72cd64c3f1fc524cfdf62c42fc685e36837))
+* **deps:** update dependency graphql-yoga to v5.20.0 ([#646](https://github.com/gbicou/countries-server/issues/646)) ([0e410a5](https://github.com/gbicou/countries-server/commit/0e410a5f7452e870eaca0b528d203fa5096bc8e2))
+* **deps:** update dependency graphql-yoga to v5.21.0 ([#649](https://github.com/gbicou/countries-server/issues/649)) ([9596a03](https://github.com/gbicou/countries-server/commit/9596a031635b726329a24c81013f8ccec817585b))
+* **deps:** update dependency graphql-yoga to v5.21.1 ([#692](https://github.com/gbicou/countries-server/issues/692)) ([bb71603](https://github.com/gbicou/countries-server/commit/bb71603c6862b1d27ea2dbb89b152e1c25a9140a))
+* **deps:** update dependency graphql-yoga to v5.21.2 ([#699](https://github.com/gbicou/countries-server/issues/699)) ([b743646](https://github.com/gbicou/countries-server/commit/b74364655f22372d3332a4ca87ce04ac3c765a1c))
+* **deps:** update dependency graphql-yoga to v5.24.6 ([#761](https://github.com/gbicou/countries-server/issues/761)) ([b0cdea5](https://github.com/gbicou/countries-server/commit/b0cdea5d07047d860512b9ad921142067155478d))
+* **deps:** update dependency graphql-yoga to v6 ([#790](https://github.com/gbicou/countries-server/issues/790)) ([ac2166d](https://github.com/gbicou/countries-server/commit/ac2166d9743b2e34ec7b8574f42717f397cfca77))
+* **deps:** update dependency h3 to v1.15.10 ([#624](https://github.com/gbicou/countries-server/issues/624)) ([c5e433a](https://github.com/gbicou/countries-server/commit/c5e433a7fccd43fd936bcffd694193bb566a5858))
+* **deps:** update dependency h3 to v1.15.11 ([#642](https://github.com/gbicou/countries-server/issues/642)) ([3fe3a1a](https://github.com/gbicou/countries-server/commit/3fe3a1aab3697ad8f19f47fa6b7ae696b7421f85))
+* **deps:** update dependency h3 to v1.15.6 ([#612](https://github.com/gbicou/countries-server/issues/612)) ([3819756](https://github.com/gbicou/countries-server/commit/381975652ac364693102f3e29e7f4eeca84be11b))
+* **deps:** update dependency h3 to v1.15.9 [security] ([#626](https://github.com/gbicou/countries-server/issues/626)) ([475bae1](https://github.com/gbicou/countries-server/commit/475bae118032dca386d15de03119b6c10776e713))
+* **deps:** update dependency h3 to v2 ([#791](https://github.com/gbicou/countries-server/issues/791)) ([21452c4](https://github.com/gbicou/countries-server/commit/21452c4f569e1e3e986d3b80ae9d0f10caf86a7c))
+* **deps:** update dependency nitropack to v2.13.2 ([#629](https://github.com/gbicou/countries-server/issues/629)) ([c3f9e87](https://github.com/gbicou/countries-server/commit/c3f9e8703b48d0cfdcf2070bc760709688ffe74f))
+* **deps:** update dependency nitropack to v2.13.3 ([#644](https://github.com/gbicou/countries-server/issues/644)) ([eab870e](https://github.com/gbicou/countries-server/commit/eab870ee6aa40aff9f6065c7ff991fc3513e4cd7))
+* **deps:** update dependency nitropack to v2.13.4 [security] ([#670](https://github.com/gbicou/countries-server/issues/670)) ([17b53fc](https://github.com/gbicou/countries-server/commit/17b53fca4e6d7ff5d13bbb5c90a3a64874bfbe5f))
+* **deps:** update dependency nitropack to v2.14.0 ([#765](https://github.com/gbicou/countries-server/issues/765)) ([c61178c](https://github.com/gbicou/countries-server/commit/c61178c5e7e2cb46fecebca5f4c2a1ed24997559))
+* upgrade to nitro v3 ([4e976e1](https://github.com/gbicou/countries-server/commit/4e976e14de9987925592623db7e19de09f300b14))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @bicou/countries-server-schema bumped to 1.7.3
+
 ## [1.6.7](https://github.com/gbicou/countries-server/compare/countries-server-v1.6.6...countries-server-v1.6.7) (2026-01-22)
 
 
