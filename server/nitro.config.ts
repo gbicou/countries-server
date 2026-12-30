@@ -1,5 +1,4 @@
-import { defineNitroConfig } from 'nitropack/config'
+import { defineConfig } from 'nitro'
 
-export default defineNitroConfig({
-  compatibilityDate: '2025-01-01',
+export default defineConfig({
 })
