@@ -18,7 +18,7 @@ catalog:
   graphql: 17.1.0
   tsdown: 0.23.13
   turbo: 2.11.17
-  typescript: 6.0.3
+  typescript: 7.1.2
   typescript-eslint: 8.77.0
 
 gitBranchLockfile: true
