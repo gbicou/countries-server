@@ -15,7 +15,7 @@ catalog:
   eslint: 10.17.0
   eslint-plugin-jsdoc: 65.10.3
   eslint-plugin-unicorn: 81.0.2
-  graphql: 16.15.0
+  graphql: 17.1.0
   tsdown: 0.23.13
   turbo: 2.11.17
   typescript: 6.0.3
