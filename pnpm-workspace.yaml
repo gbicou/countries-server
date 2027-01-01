@@ -19,7 +19,7 @@ catalog:
   tsdown: 0.23.13
   turbo: 2.11.17
   typescript: 6.0.3
-  typescript-eslint: 8.77.0
+  typescript-eslint: 8.79.0
 
 gitBranchLockfile: true
 
